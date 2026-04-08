@@ -96,9 +96,13 @@ description: 开发流程六步法。支持项目梳理、需求理解、方案�
 | 代码审查   | [review.md](reference/review.md)                 | 代码审查、Review、检查代码、看看有没有问题  |
 | Bug 修复 | [bug-fix.md](reference/bug-fix.md)               | bug、报错、崩溃、异常、不工作、出错了、测试失败 |
 
+> **项目梳理附加说明**：`project-analysis.md` 内含两个子文件：
+> - [project-analysis-batching.md](reference/project-analysis-batching.md)：判断轻量/标准/深度模式，超大项目分批策略
+> - [project-analysis-output.md](reference/project-analysis-output.md)：输出模板（五块结构：模块图、主流程、状态流、依赖表、风险点）
+
 > **方案设计专项规则说明**：`design.md` 内含两个强约束子流程：
-> - 数据库设计（Step 5）：必须先读 [reference/db-design-rules.md](reference/db-design-rules.md)
-> - 接口设计（Step 4）：必须先读 [reference/api-design-rules.md](reference/api-design-rules.md)
+> - 数据库设计（Step 4）：必须先读 [reference/db-design-rules.md](reference/db-design-rules.md)
+> - 接口设计（Step 5）：必须先读 [reference/api-design-rules.md](reference/api-design-rules.md)
 > 上述规则文件会指向公司 `ai-coding` git 仓的权威来源，**不要靠记忆直接生成，每次都必须读**。
 
 ## Step 2：读取或初始化双主文档
@@ -135,10 +139,12 @@ description: 开发流程六步法。支持项目梳理、需求理解、方案�
 
 临时方案文档默认命名：
 
-- `功能迭代方案.md`：功能迭代方案
-- `问题修复方案.md`：Bug 修复候选方案
-- `重构分批方案.md`：重构或大范围改造的批次方案
-- 如无法明确分类，再退回 `开发工作流方案.md`
+| 场景 | 文件名 | 模板来源 |
+|------|--------|----------|
+| 新增功能、流程调整、接口扩展 | `功能迭代方案.md` | [iteration-proposal.md](reference/iteration-proposal.md) |
+| Bug 修复、多候选路径排优先级 | `问题修复方案.md` | [bugfix-proposal.md](reference/bugfix-proposal.md) |
+| 重构、大范围改造、分批执行 | `重构分批方案.md` | [refactor-batch-proposal.md](reference/refactor-batch-proposal.md) |
+| 无法明确归类的候选方案 | `开发工作流方案.md` | [proposal-doc.md](reference/proposal-doc.md) |
 
 使用规则：
 

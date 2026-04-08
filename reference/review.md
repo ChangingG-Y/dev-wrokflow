@@ -78,6 +78,8 @@
 - 代码风格是否一致
 - 是否遵循项目约定的规范
 - 文件组织是否合理
+- 若涉及数据库表结构或字段设计，参照 [db-design-rules.md](db-design-rules.md) 核对公司命名规范与审计字段要求
+- 若涉及接口设计或 Swagger 文档，参照 [api-design-rules.md](api-design-rules.md) 核对公司路由规范、BaseResponse 结构与 description 要求
 
 ### Step 4：问题分类与标注
 
