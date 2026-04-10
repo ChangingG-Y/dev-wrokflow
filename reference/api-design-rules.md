@@ -1,17 +1,21 @@
 # 接口设计规范入口
 
-## 主规范来源（直接读取）
+## 主规范来源（直接读取，每次接口设计前必须读，不得靠记忆生成）
 
-执行接口设计时，必须先读取公司 git 仓的源规范文件：
+> **这四个文件是接口设计的唯一权威来源。不读这四个文件直接生成 swagger，输出视为不合规。**
 
-```
-ai-coding/skills/backend-api-design/SKILL.md
-ai-coding/skills/backend-api-design/references/swagger2-root-paths-template.md
-ai-coding/skills/backend-api-design/references/swagger2-definitions-parameters.md
-ai-coding/skills/backend-api-design/references/swagger2-delivery-checklist.md
-```
+文件路径（相对于本 skill 所在目录 `~/.claude/skills/dev-workflow/`，用 read_file 读取绝对路径）：
 
-上述文件是接口设计的权威来源，包含：HTTP 规范、路由规范、参数规范、BaseResponse、分页/列表结构、SM4 敏感字段、description 要求、Swagger 2.0 完整模板等。**不要靠记忆，每次设计前必须读取。**
+| 文件 | 绝对路径 |
+|------|----------|
+| 接口设计主规范 | `~/.claude/skills/dev-workflow/ai-coding/skills/backend-api-design/SKILL.md` |
+| paths 结构模板 | `~/.claude/skills/dev-workflow/ai-coding/skills/backend-api-design/references/swagger2-root-paths-template.md` |
+| definitions/parameters 片段 | `~/.claude/skills/dev-workflow/ai-coding/skills/backend-api-design/references/swagger2-definitions-parameters.md` |
+| 交付自检清单 | `~/.claude/skills/dev-workflow/ai-coding/skills/backend-api-design/references/swagger2-delivery-checklist.md` |
+
+上述文件包含：HTTP 规范（仅 GET/POST）、路由规范（小写+复数+连字符）、参数规范（camelCase）、BaseResponse 信封、分页/列表结构（Paginated_/List_）、SM4 敏感字段处理、description 要求、Swagger 2.0 完整模板。
+
+**每次接口设计前必须读取上述四个文件，读完后才能开始生成 Swagger JSON。**
 
 ## dev-workflow 补充规则
 
